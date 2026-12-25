@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T14:34:02.773Z",
+  "generatedAt": "2026-12-25T18:40:33.083Z",
   "envelope": {
     "greeting": "Дякуємо, що вибрали VBET ✌️",
     "signoff": "Команда VBET.",
@@ -232,6 +232,9 @@
       "fields": [
         "КАРТА"
       ],
+      "rules": [
+        "Ask bank statement"
+      ],
       "withDocuments": true
     },
     {
@@ -247,6 +250,9 @@
       "aliases": [
         "proof",
         "transaction"
+      ],
+      "rules": [
+        "Ask bank statement & iban"
       ]
     },
     {
@@ -258,7 +264,8 @@
         "КАРТА"
       ],
       "rules": [
-        "Ask bank statement & credit deposit"
+        "Ask bank statement & credit deposit",
+        "Ask bank statement & fd"
       ],
       "withDocuments": true
     },
@@ -306,6 +313,9 @@
       "fields": [
         "КАРТА",
         "ДЕПОЗИТИ"
+      ],
+      "rules": [
+        "Ask bank statement & applepay & fd"
       ],
       "withDocuments": true
     },
