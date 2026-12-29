@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T19:25:54.078Z",
+  "generatedAt": "2026-12-29T20:45:49.580Z",
   "envelope": {
     "greeting": "Дякуємо, що вибрали VBET ✌️",
     "signoff": "Команда VBET.",
@@ -36,6 +36,9 @@
       "fields": [],
       "aliases": [
         "surname"
+      ],
+      "rules": [
+        "surname change"
       ],
       "withDocuments": true
     },
